@@ -1,0 +1,4 @@
+- insert:
+    - id: local-mermaid
+      name: '@local/mermaid'
+      config: {}

@@ -1,0 +1,32 @@
+{
+  "name": "@local/mermaid",
+  "version": "0.1.0",
+  "description": "Render Mermaid diagrams in DSH chat.",
+  "repository": "github:blockcheDev/dsh-mermaid",
+  "private": true,
+  "type": "module",
+  "engines": { "dsh": "^0.4.0-alpha.1" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./dist/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "dist", "cordis.patch.yml", "locale", "icon.svg"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-chat"]
+    }
+  },
+  "scripts": {
+    "build": "esbuild client.jsx client.renderer.js --bundle --minify --target=es2022 --legal-comments=linked --outdir=dist && node -e \"require('node:fs').copyFileSync('node_modules/mermaid/LICENSE', 'dist/mermaid.LICENSE')\""
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "mermaid": "13.0.0"
+  }
+}
