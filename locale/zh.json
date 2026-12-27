@@ -7,6 +7,7 @@
     "source": "查看源码",
     "diagram": "查看图表",
     "expand": "放大查看图表",
+    "preview": "图表预览",
     "close": "关闭预览",
     "alt": "Mermaid 图表",
     "error": "Mermaid 图表未能显示，已保留源码。"

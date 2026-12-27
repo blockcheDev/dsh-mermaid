@@ -53,8 +53,8 @@ const styles = `
     color: var(--dsw-alias-label-primary);
     background: var(--dsw-alias-interactive-bg-hover, var(--dsw-alias-border-l1));
   }
-  .dsh-mermaid-button:focus-visible, .dsh-mermaid-stage:focus-visible {
-    outline: 2px solid var(--dsw-alias-brand-primary);
+  .dsh-mermaid-button:focus-visible, .dsh-mermaid-stage:focus-visible, .dsh-mermaid-canvas:focus-visible {
+    outline-style: solid;
   }
   .dsh-mermaid-return { display: flex; justify-content: flex-end; margin-bottom: 4px; }
   .dsh-mermaid-preview {
@@ -102,7 +102,7 @@ window.__ModuleLoader__.load({
         if (event.target === event.currentTarget) dialog.current.close();
       }
 
-      return <dialog ref={dialog} className="dsh-mermaid-preview" aria-label={t('expand')} onClose={onClose}
+      return <dialog ref={dialog} className="dsh-mermaid-preview" aria-label={t('preview')} onClose={onClose}
         onKeyDown={event => event.stopPropagation()} onClick={closeOnBackground}>
         <button type="button" className="dsh-mermaid-button" aria-label={t('close')} title={t('close')}
           onClick={() => dialog.current.close()}>
@@ -149,7 +149,7 @@ window.__ModuleLoader__.load({
             <Icon path="M14 4h6v6m0-6-7 7M10 20H4v-6m0 6 7-7" />
           </button>}
         </div>
-        {source ? children : <div className="dsh-mermaid-canvas">
+        {source ? children : <div className="dsh-mermaid-canvas" tabIndex={0}>
           <img src={image.src} alt={t('alt')} onError={() => setImage(null)} />
         </div>}
         {expanded && <Preview image={image} t={t} onClose={() => setExpanded(false)} />}
