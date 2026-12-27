@@ -1,11 +1,13 @@
 {
   "meta": {
     "title": "Mermaid diagrams",
-    "description": "Render mermaid code blocks locally when a chat message finishes streaming. Choose Show source to see the original code. If rendering fails, the code stays visible."
+    "description": "Render Mermaid diagrams inline in chat. Hover to view the source or enlarge a diagram. If rendering fails, the code stays visible."
   },
   "labels": {
     "source": "Show source",
     "diagram": "Show diagram",
+    "expand": "Enlarge diagram",
+    "close": "Close preview",
     "alt": "Mermaid diagram",
     "error": "Couldn’t display this Mermaid diagram. Showing the source."
   }

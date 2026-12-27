@@ -1,11 +1,13 @@
 {
   "meta": {
     "title": "Mermaid 图表",
-    "description": "在聊天消息输出完成后，本地渲染标记为 mermaid 的代码块。点击“查看源码”可切换回原文。渲染失败时保留原代码块。"
+    "description": "在聊天正文中直接显示 Mermaid 图表。悬停可查看源码或放大图表。渲染失败时保留原代码块。"
   },
   "labels": {
     "source": "查看源码",
     "diagram": "查看图表",
+    "expand": "放大查看图表",
+    "close": "关闭预览",
     "alt": "Mermaid 图表",
     "error": "Mermaid 图表未能显示，已保留源码。"
   }
