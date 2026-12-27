@@ -14,6 +14,8 @@ const palettes = {
 
 function diagramTheme({ paper, node, border, text, line, guide, group }) {
   return {
+    fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', " +
+      "'Microsoft YaHei', 'Helvetica Neue', Helvetica, Arial, sans-serif",
     fontSize: '15px', textColor: text, titleColor: text, dropShadow: 'none', strokeWidth: 1.25,
     borderColorArray: [], bkgColorArray: [],
     mainBkg: node, nodeBorder: border, nodeTextColor: text,

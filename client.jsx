@@ -7,14 +7,16 @@ const slot = 'conversation.chat.markdown.fence';
 const styles = `
   .dsh-mermaid {
     min-width: 0;
-    border-radius: 12px;
+    overflow: clip;
+    border-radius: var(--dsw-radius-lg, 12px);
     background: var(--dsw-alias-markdown-code-block, var(--dsw-alias-bg-layer-1));
   }
   .dsh-mermaid-header {
     display: flex;
     align-items: center;
     gap: 7px;
-    padding: 8px 10px 8px 16px;
+    padding: 6px 8px 6px 14px;
+    background: var(--dsw-alias-markdown-code-block-banner, transparent);
     color: var(--dsw-alias-label-secondary);
     font-size: 12px;
     line-height: 18px;
@@ -34,7 +36,7 @@ const styles = `
     background: var(--dsw-alias-interactive-bg-hover, var(--dsw-alias-border-l1));
   }
   .dsh-mermaid-header button:focus-visible { outline: 2px solid var(--dsw-alias-brand-primary); }
-  .dsh-mermaid-canvas { padding: 6px 16px 18px; overflow-x: auto; }
+  .dsh-mermaid-canvas { padding: 12px 16px; overflow-x: auto; }
   .dsh-mermaid-canvas img { display: block; width: 100%; height: auto; margin: 0 auto; }
 `;
 
