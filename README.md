@@ -2,11 +2,13 @@
 
 在 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的聊天消息中直接查看 Mermaid 图表。
 
-消息还在生成时显示原始代码，输出完成后自动绘图。点击 **查看源码** 可以使用 DSH 自带的代码块和复制按钮，点击 **查看图表** 返回。图表跟随明暗主题。遇到语法错误时，原始代码仍然可见。
+消息还在生成时显示原始代码，输出完成后自动绘图。点击 **查看源码** 可以使用 DSH 自带的代码块和复制按钮，点击 **查看图表** 返回。遇到语法错误时，原始代码仍然可见。
+
+图表跟随 DSH 的明暗主题。时序图默认只在较长的图中重复显示底部参与者，也可以在图表配置中用 `sequence.mirrorActors` 指定是否显示。
 
 ## 安装
 
-需要 Git、Node.js、npm 和 DSH Web。当前验证环境为 Node.js 26 和 DSH `0.4.0-alpha.1`。
+需要 Git、Node.js、npm 和 DSH Web。当前验证环境为 Node.js 26 和 DSH `0.4.0-rc.1`。
 
 ```sh
 git clone https://github.com/blockcheDev/dsh-mermaid.git

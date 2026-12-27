@@ -1,6 +1,6 @@
 {
   "name": "@local/mermaid",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Render Mermaid diagrams in DSH chat.",
   "repository": "github:blockcheDev/dsh-mermaid",
   "private": true,
